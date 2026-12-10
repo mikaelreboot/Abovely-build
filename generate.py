@@ -25,6 +25,7 @@ import collections
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
 from zoneinfo import ZoneInfo
@@ -110,6 +111,21 @@ def load_prs(a):
     fp = run(["git", "log", a.ref, "--first-parent", "--format=%H|%at"], cwd=a.repo).split()
     direct = [dt.datetime.fromtimestamp(int(x.split("|")[1]), TZ) for x in fp if x.split("|")[0] not in shas]
     return times, direct
+
+
+# Automated test files: a tracked file at the analysed ref whose name ends in
+# "_test.<ext>" (the repository's naming convention for its test files), or in
+# ".test.<ext>" / ".spec.<ext>", or starts with "test_" and ends in ".py".
+# Helpers, fixtures, seed data, state scripts and runners are not counted,
+# because they do not carry the test-file name.
+TEST_FILE_RE = re.compile(r"(_test|\.test|\.spec)\.[A-Za-z0-9]+$|^test_[^/]*\.py$")
+
+
+def count_test_files(a):
+    out = subprocess.run(["git", "ls-tree", "-r", "-z", "--name-only", a.ref], cwd=a.repo,
+                         check=True, capture_output=True).stdout.decode("utf-8", "surrogateescape")
+    names = [p.rsplit("/", 1)[-1] for p in out.split("\0") if p]
+    return sum(1 for n in names if TEST_FILE_RE.search(n))
 
 
 def pct(n, d):
@@ -342,6 +358,7 @@ Period: {fmt_date(s['first'])} (first commit) to {fmt_date(s['today'])}.{tz_note
 | Recorded under the founder's own identity | {f(s['founder'])} ({pct(s['founder'], n)}) |
 | Recorded by AI agents | {f(s['agents'])} ({pct(s['agents'], n)}) |
 | Pull requests merged | **{f(s['prs'])}** |
+| Automated test files in the repository | **{f(s['test_files'])}** |
 | Days with at least one commit | **{s['active_days']} of {s['calendar_days']}** calendar days since the first commit |
 | Busiest day | {fmt_date(pk_day)}, {f(pk_n)} commits |
 {hours_rows}| Commits on Friday or Saturday (the Israeli weekend) | {f(s['weekend_il'])} ({pct(s['weekend_il'], n)}) |
@@ -352,6 +369,7 @@ How to read these figures:
 - A commit is one recorded change. Each commit is attributed to the identity that recorded it. Anything not recorded under the founder's identity is counted as the work of an AI agent, which includes an AI coding agent and the agents described below. A commit under the founder's identity is not necessarily typed by hand: the founder also directs agents from his own account.
 - The total includes {f(s['merges'])} merge commits, which record the combining of work from different branches.
 - Early in the project, before the first pull request on 20 October 2026, {f(s['direct_n'])} changes were committed directly to the main line. Since then, changes reach the main line through pull requests.
+- Automated test files: tracked files on the main line whose name ends in `_test.<ext>` (the naming convention used for the repository's test files), or in `.test.<ext>` or `.spec.<ext>`, or that start with `test_` and end in `.py`. Helpers, fixtures, seed data and scripts that only prepare a test environment are not counted. The figure is the number of test files, not the number of individual test cases.
 {time_note}
 ## Activity
 
@@ -399,6 +417,7 @@ def main():
     prs, direct = load_prs(a)
     today = dt.datetime.now(TZ).date()
     s = compute(commits, prs, direct, today)
+    s["test_files"] = count_test_files(a)
     os.makedirs(os.path.join(HERE, "charts"), exist_ok=True)
     ih = a.include_hours
     chart_heatmap(s, commits, os.path.join(HERE, "charts", "activity-heatmap.svg"), ih)

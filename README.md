@@ -14,6 +14,7 @@ Period: 11 Oct 2026 (first commit) to 10 Dec 2026.
 | Recorded under the founder's own identity | 263 (21.4%) |
 | Recorded by AI agents | 964 (78.6%) |
 | Pull requests merged | **242** |
+| Automated test files in the repository | **245** |
 | Days with at least one commit | **38 of 61** calendar days since the first commit |
 | Busiest day | 2 Dec 2026, 247 commits |
 | Commits on Friday or Saturday (the Israeli weekend) | 126 (10.3%) |
@@ -24,6 +25,7 @@ How to read these figures:
 - A commit is one recorded change. Each commit is attributed to the identity that recorded it. Anything not recorded under the founder's identity is counted as the work of an AI agent, which includes an AI coding agent and the agents described below. A commit under the founder's identity is not necessarily typed by hand: the founder also directs agents from his own account.
 - The total includes 457 merge commits, which record the combining of work from different branches.
 - Early in the project, before the first pull request on 20 October 2026, 146 changes were committed directly to the main line. Since then, changes reach the main line through pull requests.
+- Automated test files: tracked files on the main line whose name ends in `_test.<ext>` (the naming convention used for the repository's test files), or in `.test.<ext>` or `.spec.<ext>`, or that start with `test_` and end in `.py`. Helpers, fixtures, seed data and scripts that only prepare a test environment are not counted. The figure is the number of test files, not the number of individual test cases.
 
 ## Activity
 
