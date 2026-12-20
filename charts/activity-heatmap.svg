@@ -2,7 +2,7 @@
 <title id="t">Daily activity</title><desc id="d">Number of commits per day, from the first commit to today.</desc>
 <rect x="0.5" y="0.5" width="759" height="427" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <text x="44" y="26" font-size="15" fill="#24292f" text-anchor="start" font-weight="600">Daily activity: all commits, founder and AI agents</text>
-<text x="44" y="44" font-size="11" fill="#57606a" text-anchor="start" font-weight="normal">11 Oct 2026 to 19 Dec 2026. One square is one day; darker means more commits.</text>
+<text x="44" y="44" font-size="11" fill="#57606a" text-anchor="start" font-weight="normal">11 Oct 2026 to 20 Dec 2026. One square is one day; darker means more commits.</text>
 <text x="36" y="92.0" font-size="10" fill="#57606a" text-anchor="end" font-weight="normal">Mon</text>
 <text x="36" y="172.0" font-size="10" fill="#57606a" text-anchor="end" font-weight="normal">Wed</text>
 <text x="36" y="252.0" font-size="10" fill="#57606a" text-anchor="end" font-weight="normal">Fri</text>
@@ -80,6 +80,7 @@
 <rect x="444" y="190" width="36" height="36" rx="2" fill="#2171b5"><title>2026-12-17: 31 commits</title></rect>
 <rect x="444" y="230" width="36" height="36" rx="2" fill="#ebedf0"><title>2026-12-18: 0 commits</title></rect>
 <rect x="444" y="270" width="36" height="36" rx="2" fill="#ebedf0"><title>2026-12-19: 0 commits</title></rect>
+<rect x="444" y="310" width="36" height="36" rx="2" fill="#ebedf0"><title>2026-12-20: 0 commits</title></rect>
 <text x="44" y="375" font-size="10" fill="#57606a" text-anchor="start" font-weight="normal">Fewer</text>
 <rect x="80" y="364" width="14" height="14" rx="2" fill="#ebedf0"/>
 <rect x="98" y="364" width="14" height="14" rx="2" fill="#c6dbef"/>
