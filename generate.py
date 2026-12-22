@@ -59,6 +59,14 @@ MILESTONES = [
     ("2026-11-22", "Photo gallery, full-screen map and a year-by-year aerial imagery slider (1997 to 2026)."),
     ("2026-11-23", "360° drone views of individual towers added."),
     ("2026-12-05", "Additional city-data map layers (transport, census, planning, public shelters)."),
+    ("2026-12-06", "Bus lines added to the map, showing the lines that serve an address."),
+    ("2026-12-13", "A new flyover route in the north of the city: 9 HD 360° drone viewpoints from Sde Dov to Ramat Aviv HaHadasha."),
+    ("2026-12-15", "Accessibility improvements: larger touch targets and stronger text contrast."),
+    ("2026-12-16", "Planning, permits and construction sites grouped in a single Upcoming buildings map layer."),
+    ("2026-12-16", "A buyer's AI agent can query the municipal map layers."),
+    ("2026-12-21", "A single shared header across the site, and a light editorial style for the map."),
+    ("2026-12-22", "Six more 360° drone viewpoints, linking the Yarkon Park and the Old North to Habima, Rothschild and Carlebach."),
+    ("2026-12-22", "Interface polish on desktop and phone: touch behaviour, keyboard focus and reduced motion."),
 ]
 
 

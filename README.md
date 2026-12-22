@@ -73,6 +73,14 @@ The team is described here by role only:
 | 3 Dec 2026 | The 1,000th commit. |
 | 5 Dec 2026 | Additional city-data map layers (transport, census, planning, public shelters). |
 | 5 Dec 2026 | The 200th pull request merged. |
+| 6 Dec 2026 | Bus lines added to the map, showing the lines that serve an address. |
+| 13 Dec 2026 | A new flyover route in the north of the city: 9 HD 360° drone viewpoints from Sde Dov to Ramat Aviv HaHadasha. |
+| 15 Dec 2026 | Accessibility improvements: larger touch targets and stronger text contrast. |
+| 16 Dec 2026 | A buyer's AI agent can query the municipal map layers. |
+| 16 Dec 2026 | Planning, permits and construction sites grouped in a single Upcoming buildings map layer. |
+| 21 Dec 2026 | A single shared header across the site, and a light editorial style for the map. |
+| 22 Dec 2026 | Interface polish on desktop and phone: touch behaviour, keyboard focus and reduced motion. |
+| 22 Dec 2026 | Six more 360° drone viewpoints, linking the Yarkon Park and the Old North to Habima, Rothschild and Carlebach. |
 
 ## About
 
