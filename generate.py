@@ -356,6 +356,8 @@ def readme(s, include_hours=False):
 
 This repository is a public record of that work. It contains no source code and no product material: only figures and charts computed from the activity history of the private repository. The founder wants the method to be visible, including how much of the work is done by AI agents.
 
+**[→ Changelog: every feature added to Abovely, month by month](CHANGELOG.md)**
+
 ## Key figures
 
 Period: {fmt_date(s['first'])} (first commit) to {fmt_date(s['today'])}.{tz_note}
