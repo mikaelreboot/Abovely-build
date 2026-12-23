@@ -4,7 +4,13 @@ What's new on [Abovely](https://abovely.com), newest first. This page lists the 
 
 Abovely is in a closed private beta, so some features below are visible to signed-in accounts only until the public opening.
 
-## Dec 2026 · 15 updates
+## Dec 2026 · 16 updates
+
+### 23 Dec · Open-source 3D dollhouse & photorealism benchmark (B20-17)
+
+**Research & Benchmarks**
+- Ran a hands-on comparative benchmark of six open-source repositories on Bnei Dan 20 — Apartment B20-17: `pascalorg/editor`, `laanlabs/openPlan3D`, and `23f2005639/planTo3D` for 2D/PDF-to-3D dollhouses; `RodrigoSKohl/InteriorDesign-for-ComfyUI`, `paulh4x/AIxArchviz_SDXLxFLUX`, and `dante01yoon/ComfySims` for 3D-to-photorealism and 360° interiors.
+- Full benchmark report, timings, blockers and pipeline recommendation published in [`benchmarks/2026-12-23-3d-photorealism-b20-17.md`](benchmarks/2026-12-23-3d-photorealism-b20-17.md).
 
 ### 22 Dec · New drone viewpoints, flagship rules and interface polish
 
