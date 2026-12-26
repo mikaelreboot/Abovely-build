@@ -8,19 +8,19 @@ This repository is a public record of that work. It contains no source code and 
 
 ## Key figures
 
-Period: 11 Oct 2026 (first commit) to 25 Dec 2026.
+Period: 11 Oct 2026 (first commit) to 26 Dec 2026.
 
 | Measure | Figure |
 | --- | --- |
-| Commits in total | **1,405** |
-| Recorded under the founder's own identity | 263 (18.7%) |
-| Recorded by AI agents | 1,142 (81.3%) |
-| Pull requests merged | **295** |
-| Automated test files in the repository | **274** |
-| Days with at least one commit | **46 of 76** calendar days since the first commit |
+| Commits in total | **1,414** |
+| Recorded under the founder's own identity | 263 (18.6%) |
+| Recorded by AI agents | 1,151 (81.4%) |
+| Pull requests merged | **304** |
+| Automated test files in the repository | **278** |
+| Days with at least one commit | **46 of 77** calendar days since the first commit |
 | Busiest day | 2 Dec 2026, 247 commits |
-| Commits on Friday or Saturday (the Israeli weekend) | 169 (12.0%) |
-| Commits on Saturday or Sunday | 280 (19.9%) |
+| Commits on Friday or Saturday (the Israeli weekend) | 178 (12.6%) |
+| Commits on Saturday or Sunday | 280 (19.8%) |
 
 How to read these figures:
 
@@ -88,4 +88,4 @@ The team is described here by role only:
 
 Abovely Israel Ltd, Tel Aviv. [abovely.com](https://abovely.com)
 
-*Figures updated automatically from the private repository history. Generated on 25 Dec 2026.*
+*Figures updated automatically from the private repository history. Generated on 26 Dec 2026.*
