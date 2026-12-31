@@ -8,24 +8,24 @@ This repository is a public record of that work. It contains no source code and 
 
 ## Key figures
 
-Period: 11 Oct 2026 (first commit) to 30 Dec 2026.
+Period: 11 Oct 2026 (first commit) to 31 Dec 2026.
 
 | Measure | Figure |
 | --- | --- |
-| Commits in total | **1,512** |
-| Recorded under the founder's own identity | 263 (17.4%) |
-| Recorded by AI agents | 1,249 (82.6%) |
-| Pull requests merged | **361** |
-| Automated test files in the repository | **299** |
-| Days with at least one commit | **50 of 81** calendar days since the first commit |
+| Commits in total | **1,531** |
+| Recorded under the founder's own identity | 263 (17.2%) |
+| Recorded by AI agents | 1,268 (82.8%) |
+| Pull requests merged | **367** |
+| Automated test files in the repository | **302** |
+| Days with at least one commit | **51 of 82** calendar days since the first commit |
 | Busiest day | 2 Dec 2026, 247 commits |
-| Commits on Friday or Saturday (the Israeli weekend) | 180 (11.9%) |
-| Commits on Saturday or Sunday | 345 (22.8%) |
+| Commits on Friday or Saturday (the Israeli weekend) | 180 (11.8%) |
+| Commits on Saturday or Sunday | 345 (22.5%) |
 
 How to read these figures:
 
 - A commit is one recorded change. Each commit is attributed to the identity that recorded it. Anything not recorded under the founder's identity is counted as the work of an AI agent, which includes an AI coding agent and the agents described below. A commit under the founder's identity is not necessarily typed by hand: the founder also directs agents from his own account.
-- The total includes 560 merge commits, which record the combining of work from different branches.
+- The total includes 568 merge commits, which record the combining of work from different branches.
 - Early in the project, before the first pull request on 20 October 2026, 146 changes were committed directly to the main line. Since then, changes reach the main line through pull requests.
 - Automated test files: tracked files on the main line whose name ends in `_test.<ext>` (the naming convention used for the repository's test files), or in `.test.<ext>` or `.spec.<ext>`, or that start with `test_` and end in `.py`. Helpers, fixtures, seed data and scripts that only prepare a test environment are not counted. The figure is the number of test files, not the number of individual test cases.
 
@@ -88,4 +88,4 @@ The team is described here by role only:
 
 Abovely Israel Ltd, Tel Aviv. [abovely.com](https://abovely.com)
 
-*Figures updated automatically from the private repository history. Generated on 30 Dec 2026.*
+*Figures updated automatically from the private repository history. Generated on 31 Dec 2026.*
